@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Dell XPS 13",
+    "desc": "Ultrabook con procesador Intel Core i7, 16GB RAM y SSD de 512GB.",
+    "purchase_price": 1100,
+    "selling_price": 1450,
+    "category": "Laptops"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Samsung Galaxy S23",
+    "desc": "Telefono de alta gama con pantalla AMOLED y camara de 50MP.",
+    "purchase_price": 700,
+    "selling_price": 950,
+    "category": "Smartphones"
+  },
+  {
+    "id": 3,
+    "name": "Monitor LG UltraWide 29",
+    "desc": "Monitor Full HD panoramico ideal para productividad.",
+    "purchase_price": 210,
+    "selling_price": 320,
+    "category": "Monitores"
+  },
+  {
+    "id": 4,
+    "name": "Tablet Microsoft Surface Pro 7",
+    "desc": "Tablet con procesador Intel Core i7 y teclado desmontable.",
+    "purchase_price": 800,
+    "selling_price": 1000,
+    "category": "Tablets"
+  },
+  {
+    "id": 5,
+    "name": "Camara DSLR Canon EOS 80D",
+    "desc": "Camara reflex digital con sensor APS-C de 24.2 MP.",
+    "purchase_price": 900,
+    "selling_price": 1200,
+    "category": "Camaras Digitales"
+  },
+  {
+    "id": 6,
+    "name": "Auriculares Bose QuietComfort 35 II",
+    "desc": "Auriculares inalambricos con cancelacion de ruido.",
+    "purchase_price": 250,
+    "selling_price": 350,
+    "category": "Auriculares"
+  },
+  {
+    "id": 7,
+    "name": "Router ASUS RT-AX86U",
+    "desc": "Router Wi-Fi 6 de alto rendimiento para hogar y juegos.",
+    "purchase_price": 150,
+    "selling_price": 220,
+    "category": "Redes y Conectividad"
+  },
+  {
+    "id": 8,
+    "name": "Teclado Mecanico Keychron K2",
+    "desc": "Teclado mecanico compacto con conectividad Bluetooth.",
+    "purchase_price": 70,
+    "selling_price": 120,
+    "category": "Perifericos"
+  },
+  {
+    "id": 9,
+    "name": "Disco SSD Samsung 970 EVO 1TB",
+    "desc": "Unidad de estado solido NVMe para alto rendimiento.",
+    "purchase_price": 95,
+    "selling_price": 140,
+    "category": "Almacenamiento"
+  },
+  {
+    "id": 10,
+    "name": "Smartwatch Apple Watch SE",
+    "desc": "Reloj inteligente con monitoreo de actividad y salud.",
+    "purchase_price": 220,
+    "selling_price": 320,
+    "category": "Wearables"
+  }
+]

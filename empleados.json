@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "position": "Frontend Developer",
+    "salary": 72000
+  },
+  {
+    "id": 2,
+    "firstName": "Maria",
+    "lastName": "Garcia",
+    "position": "Data Analyst",
+    "salary": 68000
+  },
+  {
+    "id": 3,
+    "firstName": "David",
+    "lastName": "Brown",
+    "position": "Project Manager",
+    "salary": 90000
+  },
+  {
+    "id": 4,
+    "firstName": "Laura",
+    "lastName": "Davis",
+    "position": "UI Designer",
+    "salary": 65000
+  },
+  {
+    "id": 5,
+    "firstName": "Michael",
+    "lastName": "Wilson",
+    "position": "QA Engineer",
+    "salary": 70000
+  },
+  {
+    "id": 6,
+    "firstName": "Sofia",
+    "lastName": "Martinez",
+    "position": "DevOps Engineer",
+    "salary": 93000
+  },
+  {
+    "id": 7,
+    "firstName": "James",
+    "lastName": "Anderson",
+    "position": "Business Analyst",
+    "salary": 76000
+  },
+  {
+    "id": 8,
+    "firstName": "Emma",
+    "lastName": "Thomas",
+    "position": "Mobile Developer",
+    "salary": 81000
+  },
+  {
+    "id": 9,
+    "firstName": "Daniel",
+    "lastName": "Taylor",
+    "position": "Cloud Engineer",
+    "salary": 98000
+  },
+  {
+    "id": 10,
+    "firstName": "Olivia",
+    "lastName": "Moore",
+    "position": "Content Strategist",
+    "salary": 62000
+  },
+  {
+    "id": 11,
+    "firstName": "William",
+    "lastName": "Harris",
+    "position": "Security Analyst",
+    "salary": 91000
+  },
+  {
+    "id": 12,
+    "firstName": "Ava",
+    "lastName": "Clark",
+    "position": "Scrum Master",
+    "salary": 88000
+  },
+  {
+    "id": 13,
+    "firstName": "Benjamin",
+    "lastName": "Lewis",
+    "position": "Database Administrator",
+    "salary": 94000
+  },
+  {
+    "id": 14,
+    "firstName": "Mia",
+    "lastName": "Lee",
+    "position": "Product Owner",
+    "salary": 97000
+  },
+  {
+    "id": 15,
+    "firstName": "Alexander",
+    "lastName": "Walker",
+    "position": "Systems Engineer",
+    "salary": 89000
+  },
+  {
+    "id": 16,
+    "firstName": "Charlotte",
+    "lastName": "Hall",
+    "position": "HR Specialist",
+    "salary": 61000
+  },
+  {
+    "id": 17,
+    "firstName": "Henry",
+    "lastName": "Allen",
+    "position": "Technical Writer",
+    "salary": 64000
+  },
+  {
+    "id": 18,
+    "firstName": "Elizabeth",
+    "lastName": "Jackson",
+    "position": "Customer Support Specialist",
+    "salary": 80000
+  },
+  {
+    "id": 19,
+    "firstName": "Frank",
+    "lastName": "White",
+    "position": "SEO Specialist",
+    "salary": 85000
+  },
+  {
+    "id": 21,
+    "firstName": "Noah",
+    "lastName": "Young",
+    "position": "Machine Learning Engineer",
+    "salary": 110000
+  },
+  {
+    "id": 22,
+    "firstName": "Amelia",
+    "lastName": "King",
+    "position": "Marketing Manager",
+    "salary": 87000
+  },
+  {
+    "id": 23,
+    "firstName": "Lucas",
+    "lastName": "Wright",
+    "position": "Full Stack Developer",
+    "salary": 99000
+  },
+  {
+    "id": 24,
+    "firstName": "Isabella",
+    "lastName": "Lopez",
+    "position": "Finance Analyst",
+    "salary": 78000
+  },
+  {
+    "id": 25,
+    "firstName": "Ethan",
+    "lastName": "Hill",
+    "position": "IT Support Engineer",
+    "salary": 67000
+  }
+]

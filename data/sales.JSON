@@ -1,0 +1,72 @@
+[
+  {
+    "id_sale": 1,
+    "id_item": 1,
+    "total": 1450,
+    "date": "2023-10-10",
+    "seller": 101
+  },
+  {
+    "id_sale": 2,
+    "id_item": 3,
+    "total": 320,
+    "date": "2023-10-11",
+    "seller": 102
+  },
+  {
+    "id_sale": 3,
+    "id_item": 2,
+    "total": 950,
+    "date": "2023-10-12",
+    "seller": 103
+  },
+  {
+    "id_sale": 4,
+    "id_item": 6,
+    "total": 350,
+    "date": "2023-10-13",
+    "seller": 104
+  },
+  {
+    "id_sale": 5,
+    "id_item": 5,
+    "total": 1200,
+    "date": "2023-10-14",
+    "seller": 105
+  },
+  {
+    "id_sale": 6,
+    "id_item": 9,
+    "total": 140,
+    "date": "2023-10-15",
+    "seller": 106
+  },
+  {
+    "id_sale": 7,
+    "id_item": 4,
+    "total": 1000,
+    "date": "2023-10-16",
+    "seller": 107
+  },
+  {
+    "id_sale": 8,
+    "id_item": 10,
+    "total": 320,
+    "date": "2023-10-17",
+    "seller": 108
+  },
+  {
+    "id_sale": 9,
+    "id_item": 7,
+    "total": 220,
+    "date": "2023-10-18",
+    "seller": 109
+  },
+  {
+    "id_sale": 10,
+    "id_item": 8,
+    "total": 120,
+    "date": "2023-10-19",
+    "seller": 110
+  }
+]
